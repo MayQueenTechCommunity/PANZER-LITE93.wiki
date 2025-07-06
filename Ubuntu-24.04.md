@@ -10,8 +10,8 @@
 |System|Ubuntu 24.04 LTS|
 |Display|LXQt Desktop 1.4.0 <br> X11 framework 1.21.1.4 |
 |Browser|Chromium 114.0.5735.35 |
-|Wireless|WiFi6 STA mode|
-|Nerual Network|NPU: Tensorflow-Lite|
+|Networking|Network-Manager 1.46.0 (Ethernet/WiFi)|
+|Nerual Network|NPU + Tensorflow-Lite 2.16.2|
 |Featured functions|apt-get source list, libgpiod|
 |Audio support format|WAV, MP3, AAC|
 |U-boot|2024.04|
