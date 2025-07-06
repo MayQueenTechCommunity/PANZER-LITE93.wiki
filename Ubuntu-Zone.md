@@ -3,7 +3,7 @@ Welcome to the PANZER-LITE93 wiki!
 #### Instruction
 
 * Setup instruction
-    * [24.04](https://github.com/MayQueenTechCommunity/PANZER-LITE/wiki/Ubuntu-24.04)
+    * [24.04](https://github.com/MayQueenTechCommunity/PANZER-LITE93/wiki/Ubuntu-24.04)
  
 ----
 #### Demo Images
