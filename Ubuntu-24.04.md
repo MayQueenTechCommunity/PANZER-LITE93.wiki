@@ -106,7 +106,7 @@ Connect a UVC camera via USB port, then issue the command
     $ python3.12 TFLite_detection_webcam.py --modeldir=./  --edgetpu
     (If you want to running on CPU only, please take out "--edgetpu" parameter)
 
-    Easy TFLite test
+    Simple TFLite test
     $ python3.12 ./classification.py -i grace_hopper.bmp -m mobilenet_v1.1.0_224_quant.tflite -l labels_mobilenet_quant_v1_224.txt -e /usr/lib/aarch64-linux-gnu//libethosu_delegate.so
     (If you want to running on CPU only, please take out "-e /usr/lib/aarch64-linux-gnu//libethosu_delegate.so" parameter
 
