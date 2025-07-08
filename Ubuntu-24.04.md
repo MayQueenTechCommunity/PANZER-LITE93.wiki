@@ -17,6 +17,7 @@
 |U-boot|2024.04|
 |Kernel|6.12.3|
 
+username:password = ubuntu:ubuntu
 
 ****
 ## Flashing images
