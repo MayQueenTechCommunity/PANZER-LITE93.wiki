@@ -102,13 +102,13 @@ Connect a UVC camera via USB port, then issue the command
     openCV + TFLite demo
     $ export DELEGATE_PATH=/usr/lib/aarch64-linux-gnu/libethosu_delegate.so
     $ export CAMERA_NUM=2
-    $ sudo chmod a+x /dev/ethosu0
+    $ sudo chmod 666 /dev/ethosu0
     $ cd ~/ai/TensorFlow-Lite-Object-Detection-on-Android-and-Raspberry-Pi/
     $ python3.12 TFLite_detection_webcam.py --modeldir=./  --edgetpu
     (If you want to running on CPU only, please take out "--edgetpu" parameter)
 
     Simple TFLite test
-    $ sudo chmod a+x /dev/ethosu0
-    $ python3.12 ./classification.py -i grace_hopper.bmp -m mobilenet_v1.1.0_224_quant.tflite -l labels_mobilenet_quant_v1_224.txt -e /usr/lib/aarch64-linux-gnu//libethosu_delegate.so
-    (If you want to running on CPU only, please take out "-e /usr/lib/aarch64-linux-gnu//libethosu_delegate.so" parameter
+    $ sudo chmod 666 /dev/ethosu0
+    $ python3.12 ./classification.py -i grace_hopper.bmp -m mobilenet_v1.1.0_224_quant.tflite -l labels_mobilenet_quant_v1_224.txt -e /usr/lib/aarch64-linux-gnu/libethosu_delegate.so
+    (If you want to running on CPU only, please take out "-e /usr/lib/aarch64-linux-gnu/libethosu_delegate.so" parameter
 
